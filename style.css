@@ -253,6 +253,13 @@ h2{
     grid-template-columns:repeat(3,1fr);
     gap:18px
 }
+
+.trio > .btn {
+    grid-column: 1 / -1;
+    justify-self: center;
+    margin-top: 10px;
+}
+
 .card{
     background:#fff;
     border:1px solid #e5e5df;
