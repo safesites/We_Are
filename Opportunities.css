@@ -1,0 +1,347 @@
+/* Estilos de la página individual del proyecto WE ARE Opportunities.
+   Este archivo complementa style.css y utiliza sus colores y componentes base. */
+
+.project-page {
+  padding: 30px 24px 88px;
+  overflow: hidden;
+}
+
+.project-container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 11px;
+  width: fit-content;
+  margin: 0 0 38px;
+  padding: 10px 17px;
+  border: 1px solid #e8e8e2;
+  border-radius: 999px;
+  background: #fff;
+  color: #64717b;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.breadcrumb a:hover {
+  color: var(--turq);
+}
+
+.breadcrumb span:last-child {
+  color: var(--navy);
+}
+
+.project-hero {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  align-items: center;
+  gap: 48px;
+  min-height: 440px;
+  margin-bottom: 95px;
+}
+
+.project-intro {
+  position: relative;
+  z-index: 2;
+}
+
+.project-tag {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: var(--turq);
+  color: var(--navy);
+}
+
+.project-intro h1 {
+  margin: 22px 0 22px;
+  color: var(--navy);
+  font-size: clamp(25px, 6.2vw, 45px);
+  line-height: 0.94;
+  letter-spacing: -0.06em;
+}
+
+.project-intro p {
+  max-width: 570px;
+  margin: 0 0 26px;
+  color: #46525d;
+  font-size: clamp(10px, 1.8vw, 17px);
+  line-height: 1.5;
+}
+
+.project-intro .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.project-intro .btn span {
+  font-size: 23px;
+  line-height: 1;
+}
+
+.hero-photo-wrap {
+  position: relative;
+  min-width: 0;
+  padding: 18px 0;
+}
+
+.hero-photo-wrap::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 78%;
+  height: 110%;
+  top: -5%;
+  left: 12%;
+  border-radius: 50%;
+  background: var(--turq);
+}
+
+.hero-photo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border: 4px solid #fff;
+  border-radius: 25px;
+  box-shadow: 0 18px 45px rgba(23, 33, 45, 0.14);
+}
+
+.photo-decoration {
+  position: absolute;
+  z-index: 2;
+  top: 4px;
+  right: -12px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--yellow);
+  border: 8px solid var(--cream);
+}
+
+.project-details {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  align-items: center;
+  gap: 55px;
+  padding: 55px;
+  margin-bottom: 100px;
+  border-radius: 28px;
+  background: #fff;
+  border: 1px solid #e8e8e2;
+  box-shadow: 0 10px 35px rgba(23, 33, 45, 0.045);
+}
+
+.details-copy h2,
+.gallery-heading h2,
+.project-cta h2 {
+  margin: 10px 0 18px;
+  color: var(--navy);
+  font-size: clamp(30px, 3.7vw, 46px);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+}
+
+.details-copy p {
+  max-width: 690px;
+  color: #65717a;
+  font-size: 16px;
+}
+
+.project-highlight {
+  padding: 30px;
+  border-radius: 22px;
+  background: var(--navy);
+  color: #fff;
+}
+
+.highlight-number {
+  color: var(--yellow);
+  font-size: 42px;
+  font-weight: 950;
+  letter-spacing: -0.05em;
+}
+
+.project-highlight h3 {
+  margin: 10px 0;
+  font-size: 23px;
+}
+
+.project-highlight p {
+  margin-bottom: 0;
+  color: #d6dfe5;
+}
+
+.project-gallery {
+  margin-bottom: 100px;
+}
+
+.gallery-heading {
+  max-width: 720px;
+  margin-bottom: 32px;
+}
+
+.gallery-heading p {
+  color: #65717a;
+  font-size: 17px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.gallery-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e8e8e2;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(23, 33, 45, 0.055);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(23, 33, 45, 0.12);
+}
+
+.gallery-card > img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  background: #eef0eb;
+}
+
+.gallery-card-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 112px;
+  padding: 20px;
+}
+
+.gallery-icon {
+  display: grid;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  border-radius: 15px;
+  color: var(--navy);
+  font-size: 25px;
+  font-weight: 900;
+}
+
+.icon-yellow {
+  background: #fff0b8;
+}
+
+.icon-salmon {
+  background: #ffe0dc;
+}
+
+.icon-purple {
+  background: #ded7f2;
+}
+
+.gallery-card h3 {
+  margin: 0 0 5px;
+  color: var(--navy);
+  font-size: 19px;
+  line-height: 1.2;
+}
+
+.gallery-card p {
+  margin: 0;
+  color: #68737b;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.project-cta {
+  padding: 58px 28px;
+  border-radius: 28px;
+  background: #e9ebe6;
+  text-align: center;
+}
+
+.project-cta h2 {
+  max-width: 720px;
+  margin: 12px auto;
+}
+
+.project-cta p {
+  margin: 0 auto 24px;
+  color: #66717a;
+  font-size: 17px;
+}
+
+@media (max-width: 850px) {
+  .project-hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 65px;
+  }
+
+  .project-intro h1 {
+    font-size: clamp(48px, 12vw, 72px);
+  }
+
+  .hero-photo {
+    height: clamp(230px, 55vw, 360px);
+  }
+
+  .project-details {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 30px;
+    margin-bottom: 70px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-card > img {
+    height: clamp(190px, 48vw, 290px);
+    object-fit: contain;
+  }
+
+  .project-gallery {
+    margin-bottom: 70px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-page {
+    padding: 22px 16px 60px;
+  }
+
+  .breadcrumb {
+    font-size: 11px;
+    gap: 7px;
+    padding: 9px 12px;
+  }
+
+  .project-details {
+    padding: 23px;
+  }
+
+  .gallery-card-content {
+    padding: 17px;
+  }
+
+  .project-cta {
+    padding: 42px 20px;
+  }
+}

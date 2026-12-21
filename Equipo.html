@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <link rel="stylesheet" href="Directiva.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WE ARE — Diferentes voces. Oportunidades compartidas.</title>
+<link rel="icon" type="image/png" href="Imagenes/WE_ARE.jpeg">
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a class="brand" href="index.html"><img src="Imagenes/WE_ARE.jpeg" class="brand-mark"></img> WE ARE</a><div class="links">
+</div></div></nav>
+
+
+<section class="section directory" id="equipo"><div class="container">
+  <div class="section-title"><a class="tag" style="color:white; font-size: 15px" href="index.html">← Regresar</a><br>
+  <span class="tag">NUESTRO EQUIPO</span><h2>Las personas detrás de WE ARE.</h2><p>Un equipo juvenil que trabaja desde distintas áreas para hacer crecer el proyecto.</p></div><div class="directory-grid">
+<article class="person-card director"><span class="role">Dirección General · Fundador</span><h3>Jerick Rodríguez</h3><p>Dirección general y coordinación del colectivo.</p></article>
+<article class="person-card director"><span class="role">Directorio de Comunicación</span><h3>Sofía Quintero</h3><p>Dirección de comunicación.</p></article>
+<article class="person-card director"><span class="role">Auxiliar de Comunicación</span><h3>Sebastián Gonzáles</h3><p>Apoyo al área de comunicación.</p></article>
+<article class="person-card director"><span class="role">Auxiliar de Comunicaciones</span><h3>Valentina Ramos</h3><p>Apoyo al área de comunicación.</p></article>
+<article class="person-card director"><span class="role">Auxiliar de Comunicaciones</span><h3>Doménica del Valle Machado</h3><p>Apoyo al área de comunicación.</p></article>
+<article class="person-card director"><span class="role">Auxiliar de Comunicaciones</span><h3>Jorge Bravo</h3><p>Apoyo al área de comunicación.</p></article>
+<article class="person-card director"><span class="role">Directorio de Proyectos</span><h3>Danilo Ramos</h3><p>Dirección de proyectos.</p></article>
+<article class="person-card director"><span class="role">Directorio de Proyectos</span><h3>Maria Jose Rosales</h3><p>Dirección de proyectos.</p></article>
+<article class="person-card director"><span class="role">Auxiliar de Proyectos</span><h3>Lissette Macías</h3><p>Apoyo al área de proyectos.</p></article>
+<article class="person-card director"><span class="role">Auxiliar de Proyectos</span><h3>Aura Donoso</h3><p>Apoyo al área de proyectos.</p></article>
+<article class="person-card director"><span class="role">Directorio de Logística</span><h3>Juan José Salazar</h3><p>Dirección de logística.</p></article>
+<article class="person-card director"><span class="role">Directora de Logística</span><h3>Victoria Lozano</h3><p>Dirección de logística.</p></article>
+<article class="person-card director"><span class="role">Auxiliar de Logística</span><h3>Leslie Encalada</h3><p>Apoyo al área de logística.</p></article>
+<article class="person-card director"><span class="role">Auxiliar de Logística</span><h3>Nathaly Sánchez</h3><p>Apoyo al área de logística.</p></article>
+
+
+</div></div></section>
+
+<section class="section join" id="participa"><div class="join-box"><span class="tag">PARTICIPA</span><h1>WE ARE también puede ser tu espacio.</h1><p>¿Quieres colaborar, proponer una idea, compartir una oportunidad o participar en nuestros proyectos?</p><a class="btn btn-main" href="mailto:infoweareec@gmail.com">Escríbenos</a></div></section>
+
+<footer id="contacto"><div class="footer-inner"><div><div class="brand" style="color:white"><img src="Imagenes/WE_ARE.jpeg" class="brand-mark" style="background:white;color:var(--navy)"></img> WE ARE</div><div class="footer-small" style="margin-top:10px">Diferentes voces. Oportunidades compartidas.</div></div><div class="footer-small"><strong>Contáctanos</strong><br>infoweareec@gmail.com<br>Instagram: @we.areec</div></div><div class="footer-source">Datos educativos: UNICEF Ecuador (2026) y UNESCO / Global Education Monitoring Report (2026). Las cifras corresponden a poblaciones y años de referencia específicos y pueden actualizarse cuando se publiquen nuevas estimaciones.</div></footer>
+
+<script>
+const counters=document.querySelectorAll('.number');
+const format=n=>new Intl.NumberFormat('es-EC').format(Math.floor(n));
+const animate=(el)=>{
+  const target=Number(el.dataset.target), duration=1450, start=performance.now();
+  const step=(now)=>{
+    const p=Math.min((now-start)/duration,1);
+    const eased=1-Math.pow(1-p,4);
+    el.textContent=format(target*eased);
+    if(p<1) requestAnimationFrame(step); else el.textContent=format(target);
+  };
+  requestAnimationFrame(step);
+};
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){animate(e.target);observer.unobserve(e.target)}});
+},{threshold:.35});
+counters.forEach(c=>observer.observe(c));
+</script>
+</body>
+</html>
